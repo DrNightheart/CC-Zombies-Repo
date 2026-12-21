@@ -37,9 +37,53 @@
       "modId": "ccz_devtools",
       "url": "https://raw.githubusercontent.com/DrNightheart/CC-Zombies-Repo/refs/heads/main/mods/ccz_devtools/init.lua",
       "size": 14,
-      "description": "Developer Mode",
+      "description": "Developer tools (in-game menu + next-run setup).",
       "author": "DrNightheart",
-      "version": "0.51"
+      "version": "0.8.2",
+      "category": "mod",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "mod.lua",
+          "url": "https://raw.githubusercontent.com/DrNightheart/CC-Zombies-Repo/refs/heads/main/mods/ccz_devtools/mod.lua"
+        }
+      ]
+    }
+  ],
+  "gamepacks": [
+    {
+      "name": "Multiplayer",
+      "modId": "ccz_multiplayer",
+      "url": "https://raw.githubusercontent.com/DrNightheart/CC-Zombies-Repo/refs/heads/main/gamepacks/ccz_multiplayer/init.lua",
+      "size": 120,
+      "description": "Official multiplayer Game Pack (optional download).",
+      "author": "DrNightheart",
+      "version": "0.7.17",
+      "category": "gamepack",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "mod.lua",
+          "url": "https://raw.githubusercontent.com/DrNightheart/CC-Zombies-Repo/refs/heads/main/gamepacks/ccz_multiplayer/mod.lua"
+        }
+      ]
+    },
+    {
+      "name": "Theater Mode",
+      "modId": "ccz_theater",
+      "url": "https://raw.githubusercontent.com/DrNightheart/CC-Zombies-Repo/refs/heads/main/gamepacks/ccz_theater/init.lua",
+      "size": 40,
+      "description": "Record and replay matches (official Game Pack).",
+      "author": "DrNightheart",
+      "version": "0.1.1",
+      "category": "gamepack",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "mod.lua",
+          "url": "https://raw.githubusercontent.com/DrNightheart/CC-Zombies-Repo/refs/heads/main/gamepacks/ccz_theater/mod.lua"
+        }
+      ]
     }
   ]
 }
