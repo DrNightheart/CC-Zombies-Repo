@@ -56,7 +56,7 @@
       "modId": "ccz_multiplayer",
       "url": "https://raw.githubusercontent.com/DrNightheart/CC-Zombies-Repo/refs/heads/main/gamepacks/ccz_multiplayer/init.lua",
       "size": 120,
-      "description": "Official multiplayer Game Pack (optional download).",
+      "description": "Official multiplayer Game Pack.",
       "author": "DrNightheart",
       "version": "0.7.17",
       "category": "gamepack",
@@ -71,7 +71,7 @@
     {
       "name": "Theater Mode",
       "modId": "ccz_theater",
-      "url": "THIS ERROR IS INTENTIONAL I LOWKIE CHANGED MY MIND ON MAKING IT COME OUT YET",
+      "url": "Coming Soon!",
       "size": 40,
       "description": "Coming Soon! WILL NOT INSTALL RIGHT NOW",
       "author": "DrNightheart",
